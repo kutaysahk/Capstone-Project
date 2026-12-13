@@ -1,0 +1,6 @@
+{"id": "ex1", "file": "data/satis_tr.csv", "question": "Toplam satış tutarı kaç TL'dir?"}
+{"id": "ex2", "file": "data/satis_tr.csv", "question": "İstanbul'daki satışların toplam tutarı nedir?"}
+{"id": "ex3", "file": "data/satis_tr.csv", "question": "Bölgelere göre toplam satış tutarını bir çubuk grafikte göster."}
+{"id": "ex4", "file": "data/satis_temiz.csv", "question": "Mayıs 2025'te kaç adet ürün satıldı?"}
+{"id": "ex5", "file": "data/satis_ay_adlari.csv", "question": "Aylık toplam satış tutarını bir çizgi grafikte göster."}
+{"id": "ex6", "file": "data/satis_tr.csv", "question": "En yüksek toplam tutara sahip ilk 3 müşteri kimdir?"}

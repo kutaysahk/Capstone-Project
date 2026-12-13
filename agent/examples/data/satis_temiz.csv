@@ -1,0 +1,121 @@
+Müşteri,Şehir,Bölge,Ürün,Adet,Tutar,Tarih
+Çağla Işık,ANKARA,İç Anadolu,Çay,10,364.42,2025-09-17
+Mehmet Güneş,İZMİR,Ege,Un,3,91.06,2025-01-31
+Ilgın Işık,ÇANAKKALE,Marmara,Un,37,124.56,2025-01-26
+Şükrü Güneş,İZMİR,Ege,Çay,3,6859.69,2025-10-20
+Çağla Kaya,ANKARA,İç Anadolu,Zeytinyağı,36,737.27,2025-12-31
+Çağla Doğan,İSTANBUL,Marmara,Zeytinyağı,37,10062.18,2025-08-21
+Mehmet Işık,ANKARA,İç Anadolu,Şeker,20,234.86,2025-09-26
+Mehmet Güneş,BURSA,Marmara,Un,22,660.56,2025-03-26
+Mehmet Güneş,ÇANAKKALE,Marmara,Zeytinyağı,22,149.51,2025-06-10
+Mehmet Kaya,ANKARA,İç Anadolu,Şeker,23,26515.39,2025-08-31
+İbrahim Aydın,ŞANLIURFA,Güneydoğu Anadolu,Peynir,5,31865.65,2025-06-27
+Ayşe Şahin,İSTANBUL,Marmara,Şeker,30,27880.46,2025-03-08
+Mehmet Demir,ŞANLIURFA,Güneydoğu Anadolu,Un,16,41339.91,2025-07-25
+Ömer Öztürk,IĞDIR,Doğu Anadolu,Peynir,18,37048.31,2025-07-14
+Ayşe Doğan,İZMİR,Ege,Zeytinyağı,10,88.44,2025-04-04
+Ilgın Işık,ANKARA,İç Anadolu,Şeker,19,19433.65,2025-03-06
+Özlem Güneş,ŞANLIURFA,Güneydoğu Anadolu,Un,33,855.95,2025-07-23
+Gül Kaya,BURSA,Marmara,Kahve,26,106.63,2025-08-14
+Ilgın Demir,İZMİR,Ege,Zeytinyağı,8,315.95,2025-02-21
+Şükrü Çelik,ANKARA,İç Anadolu,Şeker,40,39470.62,2025-11-05
+Özlem Doğan,ANKARA,İç Anadolu,Şeker,31,38353.22,2025-02-13
+Şükrü Güneş,İZMİR,Ege,Çay,7,33575.45,2025-04-16
+Ümit Çelik,IĞDIR,Doğu Anadolu,Peynir,24,144.74,2025-02-16
+Gül Güneş,ŞANLIURFA,Güneydoğu Anadolu,Zeytinyağı,17,40963.38,2025-09-15
+Gül Aydın,ANKARA,İç Anadolu,Peynir,15,557.71,2025-04-27
+İbrahim Doğan,İZMİR,Ege,Şeker,34,451.11,2025-04-10
+Çağla Kaya,ŞANLIURFA,Güneydoğu Anadolu,Kahve,39,20678.02,2025-02-22
+Özlem Öztürk,İZMİR,Ege,Peynir,31,189.08,2025-02-13
+Özlem Demir,ÇANAKKALE,Marmara,Un,8,820.15,2025-11-22
+Özlem Aydın,ANKARA,İç Anadolu,Peynir,6,43752.92,2025-02-13
+Ilgın Doğan,ŞANLIURFA,Güneydoğu Anadolu,Peynir,11,165.45,2025-03-16
+Şükrü Güneş,IĞDIR,Doğu Anadolu,Zeytinyağı,39,29919.80,2025-03-09
+Ümit Demir,İSTANBUL,Marmara,Un,1,722.43,2025-04-10
+Ilgın Öztürk,ÇANAKKALE,Marmara,Şeker,14,39.77,2025-10-06
+Ilgın Güneş,BURSA,Marmara,Un,9,33556.57,2025-09-14
+Şükrü Işık,İZMİR,Ege,Çay,35,23464.07,2025-03-18
+Çağla Güneş,İZMİR,Ege,Zeytinyağı,10,434.04,2025-10-12
+İbrahim Yılmaz,BURSA,Marmara,Çay,7,796.66,2025-09-17
+Özlem Öztürk,BURSA,Marmara,Zeytinyağı,36,39.66,2025-09-16
+Ümit Şahin,IĞDIR,Doğu Anadolu,Peynir,33,13196.16,2025-09-25
+Şükrü Aydın,ANKARA,İç Anadolu,Çay,36,9913.90,2025-07-20
+Gül Çelik,BURSA,Marmara,Çay,21,79.20,2025-03-21
+Gül Kaya,ŞANLIURFA,Güneydoğu Anadolu,Un,24,39844.64,2025-09-07
+Çağla Aydın,İZMİR,Ege,Kahve,15,19986.96,2025-07-02
+Özlem Yılmaz,ANKARA,İç Anadolu,Un,6,1857.25,2025-06-19
+Gül Kaya,IĞDIR,Doğu Anadolu,Çay,40,276.48,2025-05-16
+Ömer Çelik,ANKARA,İç Anadolu,Un,3,816.72,2025-03-18
+İbrahim Yılmaz,IĞDIR,Doğu Anadolu,Peynir,33,519.98,2025-04-04
+İbrahim Kaya,BURSA,Marmara,Zeytinyağı,5,253.00,2025-04-24
+Ümit Aydın,İSTANBUL,Marmara,Şeker,17,20966.03,2025-11-15
+Şükrü Çelik,İZMİR,Ege,Çay,3,481.32,2025-04-03
+İbrahim Doğan,İZMİR,Ege,Zeytinyağı,20,571.37,2025-12-11
+Ayşe Yılmaz,İZMİR,Ege,Çay,18,1799.18,2025-09-16
+Mehmet Aydın,IĞDIR,Doğu Anadolu,Peynir,13,11809.90,2025-09-11
+Gül Öztürk,IĞDIR,Doğu Anadolu,Kahve,26,873.73,2025-12-28
+Şükrü Yılmaz,ŞANLIURFA,Güneydoğu Anadolu,Çay,9,373.16,2025-11-17
+Ümit Çelik,ŞANLIURFA,Güneydoğu Anadolu,Zeytinyağı,17,3437.65,2025-05-05
+Özlem Yılmaz,ŞANLIURFA,Güneydoğu Anadolu,Şeker,19,9155.49,2025-07-06
+Gül Öztürk,ANKARA,İç Anadolu,Kahve,36,2515.66,2025-01-01
+Gül Güneş,ANKARA,İç Anadolu,Çay,25,89.24,2025-02-16
+Ayşe Çelik,ANKARA,İç Anadolu,Şeker,6,26819.23,2025-11-19
+Ilgın Aydın,İZMİR,Ege,Şeker,6,533.24,2025-09-11
+Ümit Aydın,İZMİR,Ege,Peynir,19,655.88,2025-12-25
+Ilgın Şahin,ÇANAKKALE,Marmara,Çay,33,138.29,2025-01-16
+Özlem Güneş,İSTANBUL,Marmara,Çay,9,43218.71,2025-11-18
+Özlem Kaya,İSTANBUL,Marmara,Peynir,35,617.39,2025-09-15
+İbrahim Kaya,IĞDIR,Doğu Anadolu,Şeker,6,3906.22,2025-05-01
+Özlem Aydın,ŞANLIURFA,Güneydoğu Anadolu,Çay,14,29597.02,2025-09-03
+Mehmet Işık,ŞANLIURFA,Güneydoğu Anadolu,Kahve,19,693.77,2025-06-19
+Ayşe Doğan,ANKARA,İç Anadolu,Şeker,20,6871.40,2025-12-11
+Özlem Doğan,İSTANBUL,Marmara,Un,14,13797.69,2025-03-02
+Ayşe Çelik,IĞDIR,Doğu Anadolu,Un,13,4777.59,2025-02-09
+Ömer Şahin,ÇANAKKALE,Marmara,Kahve,33,20775.84,2025-02-08
+Şükrü Işık,IĞDIR,Doğu Anadolu,Peynir,6,24058.89,2025-09-18
+Ömer Yılmaz,ANKARA,İç Anadolu,Kahve,8,11180.88,2025-01-02
+Çağla Aydın,BURSA,Marmara,Şeker,29,32996.04,2025-03-03
+Mehmet Şahin,ÇANAKKALE,Marmara,Peynir,22,34032.30,2025-01-07
+Ilgın Kaya,ŞANLIURFA,Güneydoğu Anadolu,Şeker,19,3859.00,2025-08-08
+İbrahim Demir,ÇANAKKALE,Marmara,Kahve,18,771.02,2025-05-17
+Ayşe Aydın,BURSA,Marmara,Zeytinyağı,33,35020.08,2025-10-09
+Ilgın Demir,İZMİR,Ege,Peynir,6,33223.51,2025-05-27
+Özlem Aydın,BURSA,Marmara,Şeker,4,822.04,2025-05-25
+Ömer Şahin,ANKARA,İç Anadolu,Şeker,17,43957.03,2025-09-05
+Gül Güneş,IĞDIR,Doğu Anadolu,Un,26,120.97,2025-10-09
+Ömer Demir,İZMİR,Ege,Zeytinyağı,29,44844.90,2025-04-09
+Gül Öztürk,İZMİR,Ege,Şeker,6,25458.46,2025-10-19
+Ümit Şahin,İZMİR,Ege,Un,2,19162.39,2025-05-19
+Şükrü Güneş,ANKARA,İç Anadolu,Zeytinyağı,4,26268.35,2025-11-19
+Ömer Doğan,ÇANAKKALE,Marmara,Un,14,40458.77,2025-06-09
+Ilgın Doğan,ÇANAKKALE,Marmara,Çay,2,19708.79,2025-02-07
+Mehmet Şahin,BURSA,Marmara,Kahve,34,772.08,2025-03-19
+Mehmet Güneş,IĞDIR,Doğu Anadolu,Çay,7,32756.35,2025-01-01
+Şükrü Çelik,ÇANAKKALE,Marmara,Zeytinyağı,9,41476.48,2025-11-22
+Ömer Çelik,BURSA,Marmara,Kahve,8,103.01,2025-11-04
+Çağla Şahin,İSTANBUL,Marmara,Un,1,44840.46,2025-09-27
+Ayşe Yılmaz,İZMİR,Ege,Kahve,36,43267.03,2025-09-13
+Çağla Şahin,ŞANLIURFA,Güneydoğu Anadolu,Un,27,11024.98,2025-01-18
+Gül Yılmaz,ŞANLIURFA,Güneydoğu Anadolu,Şeker,22,16942.08,2025-09-16
+Gül Doğan,İSTANBUL,Marmara,Kahve,14,453.69,2025-05-16
+Gül Doğan,ÇANAKKALE,Marmara,Un,19,111.47,2025-12-07
+Ayşe Işık,İSTANBUL,Marmara,Kahve,39,144.55,2025-08-01
+Mehmet Kaya,İSTANBUL,Marmara,Kahve,4,20784.25,2025-06-18
+Ayşe Çelik,İZMİR,Ege,Peynir,12,24091.09,2025-07-13
+Ayşe Kaya,ÇANAKKALE,Marmara,Şeker,24,886.71,2025-02-11
+Ömer Öztürk,ANKARA,İç Anadolu,Şeker,27,860.63,2025-08-10
+Gül Öztürk,İSTANBUL,Marmara,Şeker,4,9611.50,2025-08-31
+Ayşe Aydın,İSTANBUL,Marmara,Çay,27,28517.97,2025-08-26
+Çağla Çelik,İSTANBUL,Marmara,Şeker,4,33880.62,2025-11-12
+İbrahim Yılmaz,İSTANBUL,Marmara,Peynir,17,31341.40,2025-11-01
+Özlem Aydın,ÇANAKKALE,Marmara,Şeker,5,11290.12,2025-08-09
+İbrahim Demir,ÇANAKKALE,Marmara,Zeytinyağı,32,132.45,2025-05-01
+Ümit Şahin,ANKARA,İç Anadolu,Un,21,422.79,2025-03-23
+Şükrü Aydın,İZMİR,Ege,Çay,27,2490.00,2025-02-06
+Özlem Demir,ANKARA,İç Anadolu,Kahve,40,5242.59,2025-03-10
+İbrahim Çelik,BURSA,Marmara,Şeker,30,563.97,2025-10-18
+Gül Demir,ANKARA,İç Anadolu,Kahve,24,12454.74,2025-05-01
+Mehmet Aydın,İZMİR,Ege,Şeker,19,26444.35,2025-05-06
+Ayşe Kaya,IĞDIR,Doğu Anadolu,Çay,34,36571.49,2025-09-01
+İbrahim Şahin,ÇANAKKALE,Marmara,Çay,15,758.89,2025-01-26
+Çağla Güneş,İZMİR,Ege,Kahve,39,876.07,2025-08-18

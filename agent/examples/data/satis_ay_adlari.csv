@@ -1,0 +1,121 @@
+Müşteri,Şehir,Bölge,Ürün,Adet,Tutar,Tarih
+Çağla Işık,ANKARA,İç Anadolu,Çay,10,364.42,17 Eylül 2025 Çarşamba
+Mehmet Güneş,İZMİR,Ege,Un,3,91.06,31 Ocak 2025 Cuma
+Ilgın Işık,ÇANAKKALE,Marmara,Un,37,124.56,26 Ocak 2025 Pazar
+Şükrü Güneş,İZMİR,Ege,Çay,3,6859.69,20 Ekim 2025 Pazartesi
+Çağla Kaya,ANKARA,İç Anadolu,Zeytinyağı,36,737.27,31 Aralık 2025 Çarşamba
+Çağla Doğan,İSTANBUL,Marmara,Zeytinyağı,37,10062.18,21 Ağustos 2025 Perşembe
+Mehmet Işık,ANKARA,İç Anadolu,Şeker,20,234.86,26 Eylül 2025 Cuma
+Mehmet Güneş,BURSA,Marmara,Un,22,660.56,26 Mart 2025 Çarşamba
+Mehmet Güneş,ÇANAKKALE,Marmara,Zeytinyağı,22,149.51,10 Haziran 2025 Salı
+Mehmet Kaya,ANKARA,İç Anadolu,Şeker,23,26515.39,31 Ağustos 2025 Pazar
+İbrahim Aydın,ŞANLIURFA,Güneydoğu Anadolu,Peynir,5,31865.65,27 Haziran 2025 Cuma
+Ayşe Şahin,İSTANBUL,Marmara,Şeker,30,27880.46,8 Mart 2025 Cumartesi
+Mehmet Demir,ŞANLIURFA,Güneydoğu Anadolu,Un,16,41339.91,25 Temmuz 2025 Cuma
+Ömer Öztürk,IĞDIR,Doğu Anadolu,Peynir,18,37048.31,14 Temmuz 2025 Pazartesi
+Ayşe Doğan,İZMİR,Ege,Zeytinyağı,10,88.44,4 Nisan 2025 Cuma
+Ilgın Işık,ANKARA,İç Anadolu,Şeker,19,19433.65,6 Mart 2025 Perşembe
+Özlem Güneş,ŞANLIURFA,Güneydoğu Anadolu,Un,33,855.95,23 Temmuz 2025 Çarşamba
+Gül Kaya,BURSA,Marmara,Kahve,26,106.63,14 Ağustos 2025 Perşembe
+Ilgın Demir,İZMİR,Ege,Zeytinyağı,8,315.95,21 Şubat 2025 Cuma
+Şükrü Çelik,ANKARA,İç Anadolu,Şeker,40,39470.62,5 Kasım 2025 Çarşamba
+Özlem Doğan,ANKARA,İç Anadolu,Şeker,31,38353.22,13 Şubat 2025 Perşembe
+Şükrü Güneş,İZMİR,Ege,Çay,7,33575.45,16 Nisan 2025 Çarşamba
+Ümit Çelik,IĞDIR,Doğu Anadolu,Peynir,24,144.74,16 Şubat 2025 Pazar
+Gül Güneş,ŞANLIURFA,Güneydoğu Anadolu,Zeytinyağı,17,40963.38,15 Eylül 2025 Pazartesi
+Gül Aydın,ANKARA,İç Anadolu,Peynir,15,557.71,27 Nisan 2025 Pazar
+İbrahim Doğan,İZMİR,Ege,Şeker,34,451.11,10 Nisan 2025 Perşembe
+Çağla Kaya,ŞANLIURFA,Güneydoğu Anadolu,Kahve,39,20678.02,22 Şubat 2025 Cumartesi
+Özlem Öztürk,İZMİR,Ege,Peynir,31,189.08,13 Şubat 2025 Perşembe
+Özlem Demir,ÇANAKKALE,Marmara,Un,8,820.15,22 Kasım 2025 Cumartesi
+Özlem Aydın,ANKARA,İç Anadolu,Peynir,6,43752.92,13 Şubat 2025 Perşembe
+Ilgın Doğan,ŞANLIURFA,Güneydoğu Anadolu,Peynir,11,165.45,16 Mart 2025 Pazar
+Şükrü Güneş,IĞDIR,Doğu Anadolu,Zeytinyağı,39,29919.80,9 Mart 2025 Pazar
+Ümit Demir,İSTANBUL,Marmara,Un,1,722.43,10 Nisan 2025 Perşembe
+Ilgın Öztürk,ÇANAKKALE,Marmara,Şeker,14,39.77,6 Ekim 2025 Pazartesi
+Ilgın Güneş,BURSA,Marmara,Un,9,33556.57,14 Eylül 2025 Pazar
+Şükrü Işık,İZMİR,Ege,Çay,35,23464.07,18 Mart 2025 Salı
+Çağla Güneş,İZMİR,Ege,Zeytinyağı,10,434.04,12 Ekim 2025 Pazar
+İbrahim Yılmaz,BURSA,Marmara,Çay,7,796.66,17 Eylül 2025 Çarşamba
+Özlem Öztürk,BURSA,Marmara,Zeytinyağı,36,39.66,16 Eylül 2025 Salı
+Ümit Şahin,IĞDIR,Doğu Anadolu,Peynir,33,13196.16,25 Eylül 2025 Perşembe
+Şükrü Aydın,ANKARA,İç Anadolu,Çay,36,9913.90,20 Temmuz 2025 Pazar
+Gül Çelik,BURSA,Marmara,Çay,21,79.20,21 Mart 2025 Cuma
+Gül Kaya,ŞANLIURFA,Güneydoğu Anadolu,Un,24,39844.64,7 Eylül 2025 Pazar
+Çağla Aydın,İZMİR,Ege,Kahve,15,19986.96,2 Temmuz 2025 Çarşamba
+Özlem Yılmaz,ANKARA,İç Anadolu,Un,6,1857.25,19 Haziran 2025 Perşembe
+Gül Kaya,IĞDIR,Doğu Anadolu,Çay,40,276.48,16 Mayıs 2025 Cuma
+Ömer Çelik,ANKARA,İç Anadolu,Un,3,816.72,18 Mart 2025 Salı
+İbrahim Yılmaz,IĞDIR,Doğu Anadolu,Peynir,33,519.98,4 Nisan 2025 Cuma
+İbrahim Kaya,BURSA,Marmara,Zeytinyağı,5,253.00,24 Nisan 2025 Perşembe
+Ümit Aydın,İSTANBUL,Marmara,Şeker,17,20966.03,15 Kasım 2025 Cumartesi
+Şükrü Çelik,İZMİR,Ege,Çay,3,481.32,3 Nisan 2025 Perşembe
+İbrahim Doğan,İZMİR,Ege,Zeytinyağı,20,571.37,11 Aralık 2025 Perşembe
+Ayşe Yılmaz,İZMİR,Ege,Çay,18,1799.18,16 Eylül 2025 Salı
+Mehmet Aydın,IĞDIR,Doğu Anadolu,Peynir,13,11809.90,11 Eylül 2025 Perşembe
+Gül Öztürk,IĞDIR,Doğu Anadolu,Kahve,26,873.73,28 Aralık 2025 Pazar
+Şükrü Yılmaz,ŞANLIURFA,Güneydoğu Anadolu,Çay,9,373.16,17 Kasım 2025 Pazartesi
+Ümit Çelik,ŞANLIURFA,Güneydoğu Anadolu,Zeytinyağı,17,3437.65,5 Mayıs 2025 Pazartesi
+Özlem Yılmaz,ŞANLIURFA,Güneydoğu Anadolu,Şeker,19,9155.49,6 Temmuz 2025 Pazar
+Gül Öztürk,ANKARA,İç Anadolu,Kahve,36,2515.66,1 Ocak 2025 Çarşamba
+Gül Güneş,ANKARA,İç Anadolu,Çay,25,89.24,16 Şubat 2025 Pazar
+Ayşe Çelik,ANKARA,İç Anadolu,Şeker,6,26819.23,19 Kasım 2025 Çarşamba
+Ilgın Aydın,İZMİR,Ege,Şeker,6,533.24,11 Eylül 2025 Perşembe
+Ümit Aydın,İZMİR,Ege,Peynir,19,655.88,25 Aralık 2025 Perşembe
+Ilgın Şahin,ÇANAKKALE,Marmara,Çay,33,138.29,16 Ocak 2025 Perşembe
+Özlem Güneş,İSTANBUL,Marmara,Çay,9,43218.71,18 Kasım 2025 Salı
+Özlem Kaya,İSTANBUL,Marmara,Peynir,35,617.39,15 Eylül 2025 Pazartesi
+İbrahim Kaya,IĞDIR,Doğu Anadolu,Şeker,6,3906.22,1 Mayıs 2025 Perşembe
+Özlem Aydın,ŞANLIURFA,Güneydoğu Anadolu,Çay,14,29597.02,3 Eylül 2025 Çarşamba
+Mehmet Işık,ŞANLIURFA,Güneydoğu Anadolu,Kahve,19,693.77,19 Haziran 2025 Perşembe
+Ayşe Doğan,ANKARA,İç Anadolu,Şeker,20,6871.40,11 Aralık 2025 Perşembe
+Özlem Doğan,İSTANBUL,Marmara,Un,14,13797.69,2 Mart 2025 Pazar
+Ayşe Çelik,IĞDIR,Doğu Anadolu,Un,13,4777.59,9 Şubat 2025 Pazar
+Ömer Şahin,ÇANAKKALE,Marmara,Kahve,33,20775.84,8 Şubat 2025 Cumartesi
+Şükrü Işık,IĞDIR,Doğu Anadolu,Peynir,6,24058.89,18 Eylül 2025 Perşembe
+Ömer Yılmaz,ANKARA,İç Anadolu,Kahve,8,11180.88,2 Ocak 2025 Perşembe
+Çağla Aydın,BURSA,Marmara,Şeker,29,32996.04,3 Mart 2025 Pazartesi
+Mehmet Şahin,ÇANAKKALE,Marmara,Peynir,22,34032.30,7 Ocak 2025 Salı
+Ilgın Kaya,ŞANLIURFA,Güneydoğu Anadolu,Şeker,19,3859.00,8 Ağustos 2025 Cuma
+İbrahim Demir,ÇANAKKALE,Marmara,Kahve,18,771.02,17 Mayıs 2025 Cumartesi
+Ayşe Aydın,BURSA,Marmara,Zeytinyağı,33,35020.08,9 Ekim 2025 Perşembe
+Ilgın Demir,İZMİR,Ege,Peynir,6,33223.51,27 Mayıs 2025 Salı
+Özlem Aydın,BURSA,Marmara,Şeker,4,822.04,25 Mayıs 2025 Pazar
+Ömer Şahin,ANKARA,İç Anadolu,Şeker,17,43957.03,5 Eylül 2025 Cuma
+Gül Güneş,IĞDIR,Doğu Anadolu,Un,26,120.97,9 Ekim 2025 Perşembe
+Ömer Demir,İZMİR,Ege,Zeytinyağı,29,44844.90,9 Nisan 2025 Çarşamba
+Gül Öztürk,İZMİR,Ege,Şeker,6,25458.46,19 Ekim 2025 Pazar
+Ümit Şahin,İZMİR,Ege,Un,2,19162.39,19 Mayıs 2025 Pazartesi
+Şükrü Güneş,ANKARA,İç Anadolu,Zeytinyağı,4,26268.35,19 Kasım 2025 Çarşamba
+Ömer Doğan,ÇANAKKALE,Marmara,Un,14,40458.77,9 Haziran 2025 Pazartesi
+Ilgın Doğan,ÇANAKKALE,Marmara,Çay,2,19708.79,7 Şubat 2025 Cuma
+Mehmet Şahin,BURSA,Marmara,Kahve,34,772.08,19 Mart 2025 Çarşamba
+Mehmet Güneş,IĞDIR,Doğu Anadolu,Çay,7,32756.35,1 Ocak 2025 Çarşamba
+Şükrü Çelik,ÇANAKKALE,Marmara,Zeytinyağı,9,41476.48,22 Kasım 2025 Cumartesi
+Ömer Çelik,BURSA,Marmara,Kahve,8,103.01,4 Kasım 2025 Salı
+Çağla Şahin,İSTANBUL,Marmara,Un,1,44840.46,27 Eylül 2025 Cumartesi
+Ayşe Yılmaz,İZMİR,Ege,Kahve,36,43267.03,13 Eylül 2025 Cumartesi
+Çağla Şahin,ŞANLIURFA,Güneydoğu Anadolu,Un,27,11024.98,18 Ocak 2025 Cumartesi
+Gül Yılmaz,ŞANLIURFA,Güneydoğu Anadolu,Şeker,22,16942.08,16 Eylül 2025 Salı
+Gül Doğan,İSTANBUL,Marmara,Kahve,14,453.69,16 Mayıs 2025 Cuma
+Gül Doğan,ÇANAKKALE,Marmara,Un,19,111.47,7 Aralık 2025 Pazar
+Ayşe Işık,İSTANBUL,Marmara,Kahve,39,144.55,1 Ağustos 2025 Cuma
+Mehmet Kaya,İSTANBUL,Marmara,Kahve,4,20784.25,18 Haziran 2025 Çarşamba
+Ayşe Çelik,İZMİR,Ege,Peynir,12,24091.09,13 Temmuz 2025 Pazar
+Ayşe Kaya,ÇANAKKALE,Marmara,Şeker,24,886.71,11 Şubat 2025 Salı
+Ömer Öztürk,ANKARA,İç Anadolu,Şeker,27,860.63,10 Ağustos 2025 Pazar
+Gül Öztürk,İSTANBUL,Marmara,Şeker,4,9611.50,31 Ağustos 2025 Pazar
+Ayşe Aydın,İSTANBUL,Marmara,Çay,27,28517.97,26 Ağustos 2025 Salı
+Çağla Çelik,İSTANBUL,Marmara,Şeker,4,33880.62,12 Kasım 2025 Çarşamba
+İbrahim Yılmaz,İSTANBUL,Marmara,Peynir,17,31341.40,1 Kasım 2025 Cumartesi
+Özlem Aydın,ÇANAKKALE,Marmara,Şeker,5,11290.12,9 Ağustos 2025 Cumartesi
+İbrahim Demir,ÇANAKKALE,Marmara,Zeytinyağı,32,132.45,1 Mayıs 2025 Perşembe
+Ümit Şahin,ANKARA,İç Anadolu,Un,21,422.79,23 Mart 2025 Pazar
+Şükrü Aydın,İZMİR,Ege,Çay,27,2490.00,6 Şubat 2025 Perşembe
+Özlem Demir,ANKARA,İç Anadolu,Kahve,40,5242.59,10 Mart 2025 Pazartesi
+İbrahim Çelik,BURSA,Marmara,Şeker,30,563.97,18 Ekim 2025 Cumartesi
+Gül Demir,ANKARA,İç Anadolu,Kahve,24,12454.74,1 Mayıs 2025 Perşembe
+Mehmet Aydın,İZMİR,Ege,Şeker,19,26444.35,6 Mayıs 2025 Salı
+Ayşe Kaya,IĞDIR,Doğu Anadolu,Çay,34,36571.49,1 Eylül 2025 Pazartesi
+İbrahim Şahin,ÇANAKKALE,Marmara,Çay,15,758.89,26 Ocak 2025 Pazar
+Çağla Güneş,İZMİR,Ege,Kahve,39,876.07,18 Ağustos 2025 Pazartesi
