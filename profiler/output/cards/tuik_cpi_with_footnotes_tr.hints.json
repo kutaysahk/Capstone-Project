@@ -1,0 +1,103 @@
+{
+  "file": "tuik_cpi_with_footnotes_tr.xlsx",
+  "card_mode": "hints",
+  "profiler_version": "1.0",
+  "format": "xlsx",
+  "sheets": {
+    "TÜFE": {
+      "rows": 268,
+      "metadata_rows": [],
+      "header_rows": [
+        1
+      ],
+      "data_rows": "2–264 (263 rows)",
+      "footnote_rows": [
+        266,
+        267,
+        268
+      ]
+    }
+  },
+  "columns": {
+    "(first sheet)": {
+      "A": {
+        "name": "Dönem",
+        "dtype": "text: YYYY-MM periods",
+        "samples": [
+          "2026-11",
+          "2026-10",
+          "2026-09"
+        ],
+        "null_count": 0
+      },
+      "B": {
+        "name": "Endeks",
+        "dtype": "decimal number",
+        "samples": [
+          142.33,
+          140.77,
+          137.23
+        ],
+        "null_count": 0,
+        "missing_tokens": {
+          "-": 3
+        }
+      },
+      "C": {
+        "name": "Aylık Değişim (%)",
+        "dtype": "decimal number",
+        "samples": [
+          1.11,
+          2.58,
+          1.84
+        ],
+        "null_count": 0
+      },
+      "D": {
+        "name": "Yılbaşına Göre Değişim (%)",
+        "dtype": "decimal number",
+        "samples": [
+          28.94,
+          27.52,
+          24.32
+        ],
+        "null_count": 0
+      },
+      "E": {
+        "name": "Yıllık Değişim (%)",
+        "dtype": "decimal number",
+        "samples": [
+          30.08,
+          29.77,
+          29.73
+        ],
+        "null_count": 0
+      },
+      "F": {
+        "name": "12 Aylık Ortalama Değişim (%)",
+        "dtype": "decimal number",
+        "samples": [
+          31.13,
+          31.23,
+          31.49
+        ],
+        "null_count": 0
+      }
+    }
+  },
+  "locale_flags": [
+    "missing_value_tokens",
+    "turkish_column_names"
+  ],
+  "observations": {
+    "HEADER_TURKISH": "Column names contain Turkish letters: ['Dönem', 'Aylık Değişim (%)', 'Yılbaşına Göre Değişim (%)', 'Yıllık Değişim (%)', '12 Aylık Ortalama Değişim (%)']. HINT: Type them exactly or rename the columns.",
+    "SIMILAR_COLUMNS": "4 different change-rate columns: Aylık Değişim (%); Yılbaşına Göre Değişim (%); Yıllık Değişim (%); 12 Aylık Ortalama Değişim (%). HINT: Choose by exact meaning (annual inflation = change vs the same month last year).",
+    "PERIOD_TEXT (columns A)": "Periods are text in 'YYYY-MM' form. HINT: Parse them or compare them as strings.",
+    "MISSING_TOKEN (columns B)": "3 cells hold ['-'] instead of a number (missing values). HINT: isna() does not see them; use na_values=['-'].",
+    "PRECISION_VARIES (columns B)": "Decimal places vary within the column (count by number of decimals: {2: 11, 3: 1, 5: 19, 6: 229}). HINT: Some values are rounded more than others; do not compare them exactly.",
+    "MIXED_NUMERIC_TYPES (columns C–F)": "Column mixes 3 integer and 260 decimal values. HINT: Cast to float.",
+    "DESC_ORDER": "Rows run newest first (2026-11 … 2005-01). HINT: Sort before 'first/last', diff or pct_change.",
+    "FOOTNOTE_ROWS": "3 footnote rows below the table (rows 266–268, e.g. 'Kaynak: TÜİK, Tüketici Fiyat Endeksi'). HINT: Drop them."
+  },
+  "read_hint": "pd.read_excel(path, sheet_name='TÜFE', na_values=['-'])  # then drop footnote rows [266, 267, 268] (keep rows whose first column is a period)"
+}

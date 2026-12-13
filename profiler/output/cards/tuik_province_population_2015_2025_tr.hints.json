@@ -1,0 +1,59 @@
+{
+  "file": "tuik_province_population_2015_2025_tr.csv",
+  "card_mode": "hints",
+  "profiler_version": "1.0",
+  "format": "csv",
+  "encoding": "cp1254",
+  "separator": ";",
+  "thousands": ".",
+  "header_rows": 1,
+  "n_rows": 81,
+  "columns": {
+    "A": {
+      "name": "İl",
+      "dtype": "text",
+      "samples": [
+        "İstanbul",
+        "Tekirdağ",
+        "Edirne"
+      ],
+      "null_count": 0
+    },
+    "B–L": {
+      "names": "2015 … 2025 (11 year columns, one per year)",
+      "dtype": "text: digits with '.' groups",
+      "samples": [
+        "14.657.434",
+        "937.910",
+        "402.537"
+      ],
+      "null_count (all columns)": 0,
+      "missing_tokens (all columns)": {
+        "-": 3
+      },
+      "columns with missing tokens": [
+        "C"
+      ]
+    }
+  },
+  "locale_flags": [
+    "cp1254_encoding",
+    "decimal_comma_thousands_dot",
+    "missing_value_tokens",
+    "non_comma_separator",
+    "thousands_dot_ambiguous",
+    "turkish_characters",
+    "turkish_column_names"
+  ],
+  "observations": {
+    "ENCODING_CP1254": "Encoding is cp1254 (Turkish Windows): not valid UTF-8; cp1254 gives 43 Turkish letters (e.g. 'İ', 'ş', 'ğ'). HINT: Use encoding='cp1254'; UTF-8 fails and latin-1 garbles 'İ'/'ş'.",
+    "SEPARATOR": "Fields are separated by ';'. HINT: Use sep=';'.",
+    "HEADER_TURKISH": "Column names contain Turkish letters: ['İl']. HINT: Type them exactly or rename the columns.",
+    "WIDE_YEARS": "11 columns are years (2015…2025); the years are column names, not values. HINT: Melt to long format and cast year to int.",
+    "TURKISH_I (columns A)": "Values contain the Turkish letters 'İ'/'ı'. HINT: str.lower()/upper() are not Turkish-aware ('İzmir'.upper() -> 'İZMIR'); compare with a normalised key.",
+    "NUM_TR_FORMAT (columns B–L)": "Numbers are written in Turkish format (e.g. '14.657.434'): '.' separates thousands. HINT: Use thousands='.'.",
+    "NUM_AMBIGUOUS_DOT (columns B–L)": "61 values like '937.910' have a single '.' followed by 3 digits; in this column '.' separates thousands ('937.910' = 937910), because other values in this column show it. HINT: Default parsing reads '937.910' as the decimal 937.910; remove '.' before converting.",
+    "MISSING_TOKEN (columns C)": "3 cells hold ['-'] instead of a number (missing values). HINT: isna() does not see them; use na_values=['-']."
+  },
+  "read_hint": "pd.read_csv(path, encoding='cp1254', sep=';', thousands='.', decimal=',', na_values=['-'])"
+}

@@ -1,0 +1,16 @@
+CONTEXT CARD — Ay ve Yıllara Göre Kaydı Yapılan ve Kaydı Silinen Motorlu Kara Taşıtları Sayısı (TR,DF_MOTORLU_KARA_TASIT_KAYDI_V1,1.0).xlsx (xlsx, 59.2 KB)
+sheet 'TR M PN': 510 rows × 20 cols; metadata rows 1–4; header rows [6, 7, 8]; data rows 9–510 (502); unit: Sayı
+  columns: A='Araç Türü / Zaman':period_ym, B='Araç Türü / Ay':month_tr, C='Toplam / Trafikten Kaydı Silinen Motorlu Kara Taş':num_int, D='Toplam / Trafiğe Kaydı Yapılan Motorlu Kara Taşıt':num_int, E='Otomobil / Trafikten Kaydı Silinen Motorlu Kara Taş':num_int, F='Otomobil / Trafiğe Kaydı Yapılan Motorlu Kara Taşıt':num_int, G='Minibüs / Trafikten Kaydı Silinen Motorlu Kara Taş':num_int, H='Minibüs / Trafiğe Kaydı Yapılan Motorlu Kara Taşıt':num_int, I='Otobüs / Trafikten Kaydı Silinen Motorlu Kara Taş':num_int, J='Otobüs / Trafiğe Kaydı Yapılan Motorlu Kara Taşıt':num_int, K='Kamyonet / Trafikten Kaydı Silinen Motorlu Kara Taş':num_int, L='Kamyonet / Trafiğe Kaydı Yapılan Motorlu Kara Taşıt':num_int, M='Kamyon / Trafikten Kaydı Silinen Motorlu Kara Taş':num_int, N='Kamyon / Trafiğe Kaydı Yapılan Motorlu Kara Taşıt':num_int, O='Motosiklet / Trafikten Kaydı Silinen Motorlu Kara Taş':num_int, P='Motosiklet / Trafiğe Kaydı Yapılan Motorlu Kara Taşıt':num_int, Q='Özel Amaçlı / Trafikten Kaydı Silinen Motorlu Kara Taş':num_int, R='Özel Amaçlı / Trafiğe Kaydı Yapılan Motorlu Kara Taşıt':num_int, S='Traktör / Trafikten Kaydı Silinen Motorlu Kara Taş':num_int, T='Traktör / Trafiğe Kaydı Yapılan Motorlu Kara Taşıt':num_int
+FINDINGS:
+- METADATA_ROWS: Rows 1–4 hold titles/metadata above the table.
+- MULTIROW_HEADER: Header spans 3 rows (6, 7, 8) with 12 merged cells.
+- HEADER_SPACES: Column names with leading/trailing spaces: ['Zaman  ', 'Ay  '].
+- TOTAL_COLUMN: Column(s) C, D are labelled as totals (Toplam) of the other columns.
+- TRAILING_SPACES [columns A–B]: 502 values have leading/trailing spaces (e.g. '2026-10  ').
+- PERIOD_TEXT [columns A]: Periods are text in 'YYYY-MM' form.
+- MONTH_NAMES_TR [columns B]: Values include Turkish month names (Ocak … Aralık).
+- CUMULATIVE_ROWS [columns B]: 240 rows carry a month-range label (e.g. 'Ocak-Ekim'): cumulative totals from January, mixed with the monthly rows.
+- TURKISH_I [columns B]: Values contain the Turkish letters 'İ'/'ı'.
+- DISPLAY_ROUNDED [columns C–T]: Whole numbers are displayed with 2 decimals (format '#,##0.00').
+- DESC_ORDER: Rows run newest first (2026-10 … 2005-01).
+- ORDER_BROKEN: Rows are mostly newest first but the order breaks 1 time(s): rows 114–115 (2022-03 then 2022-04).

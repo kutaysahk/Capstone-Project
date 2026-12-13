@@ -1,0 +1,92 @@
+{
+  "file": "Kişi başına bölgesel gayrisafi yurt içi hasıla (TR,DF_UH_BH_KISI_BASI,1.0).xlsx",
+  "card_mode": "hints",
+  "profiler_version": "1.0",
+  "format": "xlsx",
+  "sheets": {
+    "A 2009 2024": {
+      "rows": 89,
+      "metadata_rows": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "header_rows": [
+        6,
+        7
+      ],
+      "data_rows": "8–89 (82 rows)",
+      "metadata": {
+        "title": "Kişi başına bölgesel gayrisafi yurt içi hasıla",
+        "Gözlem Sıklığı": "[A] Yıllık",
+        "Baz Yılı": "[2009] 2009",
+        "Zaman": "2024"
+      }
+    },
+    "A 2009 2023 … A 2009 2015 (9 sheets)": "same layout as the first sheet; metadata 'Zaman' = 2023 … 2015"
+  },
+  "columns": {
+    "(first sheet)": {
+      "A": {
+        "name": "Ölçü Birimi   | Düzey Seviye  ",
+        "dtype": "text",
+        "samples": [
+          "[0] TR  ",
+          "[3] İBBS-3 (81 İl)  "
+        ],
+        "null_count": 0
+      },
+      "B": {
+        "name": "Ölçü Birimi   | Coğrafi Kapsam  ",
+        "dtype": "text",
+        "samples": [
+          "[TR] Türkiye  ",
+          "[TR100] İstanbul  ",
+          "[TR212] Edirne  "
+        ],
+        "null_count": 0
+      },
+      "C": {
+        "name": "[TRY] Türk Lirası  ",
+        "dtype": "decimal number",
+        "samples": [
+          503075.557355846,
+          802669.243539688,
+          417266.190673967
+        ],
+        "null_count": 0
+      },
+      "D": {
+        "name": "[USD] ABD doları  ",
+        "dtype": "decimal number",
+        "samples": [
+          15325.1256559432,
+          24451.6093806274,
+          12711.1260138844
+        ],
+        "null_count": 0
+      }
+    }
+  },
+  "locale_flags": [
+    "turkish_characters",
+    "turkish_column_names"
+  ],
+  "observations": {
+    "MULTI_SHEET": "The workbook has 10 sheets: ['A 2009 2024', 'A 2009 2023', 'A 2009 2022', 'A 2009 2021', 'A 2009 2020', 'A 2009 2019'] …. HINT: pd.read_excel reads only the first by default; use sheet_name=None.",
+    "METADATA_ROWS ((10/10 sheets))": "Rows 1–4 hold titles/metadata above the table. HINT: Skip them when reading.",
+    "BASE_YEAR ((10/10 sheets))": "Metadata names a base year/period '[2009] 2009'. HINT: It is an index or price base, not the first year of data.",
+    "YEAR_IN_METADATA ((10/10 sheets))": "The year (2024) appears only in the metadata line 'Zaman', not as a column. HINT: Add the year to the rows yourself.",
+    "MULTIROW_HEADER ((10/10 sheets))": "Header spans 2 rows (6, 7) with 2 merged cells. HINT: Build column names yourself (header=None + positions).",
+    "HEADER_SPACES ((10/10 sheets))": "Column names with leading/trailing spaces: ['Düzey Seviye  ', 'Coğrafi Kapsam  ']. HINT: Strip df.columns.",
+    "HEADER_TURKISH ((10/10 sheets))": "Column names contain Turkish letters: ['Düzey Seviye', 'Coğrafi Kapsam']. HINT: Type them exactly or rename the columns.",
+    "MULTI_UNIT ((10/10 sheets))": "Values are given in more than one unit side by side (TRY and USD). HINT: Pick the column for the unit the question asks for.",
+    "TRAILING_SPACES (columns A–B (10/10 sheets))": "82 values have leading/trailing spaces (e.g. '[0] TR  '). HINT: Strip values before comparing or filtering.",
+    "CODE_PREFIX (columns A–B (10/10 sheets))": "Labels start with a code in brackets (e.g. '[0] TR'). HINT: Strip the code, or use it as the key, before joining on names.",
+    "TURKISH_I (columns A–B (10/10 sheets))": "Values contain the Turkish letters 'İ'/'ı'. HINT: str.lower()/upper() are not Turkish-aware ('İzmir'.upper() -> 'İZMIR'); compare with a normalised key.",
+    "TOTAL_ROW ((10/10 sheets))": "Row(s) [8] are total rows ('[TR] Türkiye') (its code [TR] starts the codes of 81 other rows) among the item rows. HINT: Exclude them from sums, rankings and counts.",
+    "SHEETNAME_YEARS ((10/10 sheets))": "Sheet names contain more than one year (e.g. 'A 2009 2024'). HINT: A regex taking the first year from the sheet name gets the wrong year."
+  },
+  "read_hint": "pd.read_excel(path, sheet_name=None, header=None)  # data rows are Excel rows 8–89 (iloc 7:89)"
+}

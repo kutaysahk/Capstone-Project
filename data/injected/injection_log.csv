@@ -1,0 +1,16 @@
+file,error_type,location,action,original_example,injected_example
+tuik_gdp_per_capita_2024_tr.csv,Turkish character encoding,whole file,saved as cp1254,UTF-8,cp1254
+tuik_gdp_per_capita_2024_tr.csv,Separator and number format,whole file,"separator ';', decimal ',', thousands '.'",802669.243539688,"802.669,24"
+tuik_gdp_per_capita_2024_tr.csv,Column-name mismatch,header row,Turkish column names with spaces and parentheses,gdp_per_capita_try,Kişi Başı GSYH (TL)
+tuik_province_population_2015_2025_tr.csv,Missing values,Bayburt / 2016,value replaced with '-',90.154,-
+tuik_province_population_2015_2025_tr.csv,Missing values,Ardahan / 2016,value replaced with '-',98.335,-
+tuik_province_population_2015_2025_tr.csv,Missing values,Tunceli / 2016,value replaced with '-',82.193,-
+tuik_province_population_2015_2025_tr.csv,Turkish character encoding,whole file,saved as cp1254,UTF-8,cp1254
+tuik_province_population_2015_2025_tr.csv,Separator and number format,all number cells,"separator ';', thousands separator '.'",15754053,15.754.053
+tuik_vehicle_registrations_tr.xlsx,Date parsing,Tarih column,period converted to DD.MM.YYYY text,2025-03,01.03.2025
+tuik_vehicle_registrations_tr.xlsx,Data type,"Kayıt Yapılan, Kaydı Silinen",numbers stored as TEXT with Turkish thousands separator,62097,'62.097' (text)
+tuik_vehicle_registrations_tr.xlsx,Column-name mismatch,Araç Türü column,trailing space added to column name,Araç Türü,'Araç Türü '
+tuik_cpi_with_footnotes_tr.xlsx,Missing values,2020-06 / Endeks,value replaced with '-',14.634196,-
+tuik_cpi_with_footnotes_tr.xlsx,Missing values,2020-05 / Endeks,value replaced with '-',14.470212,-
+tuik_cpi_with_footnotes_tr.xlsx,Missing values,2020-04 / Endeks,value replaced with '-',14.275755,-
+tuik_cpi_with_footnotes_tr.xlsx,Footnote rows,below the table,1 empty row + 3 footnote rows added,-,"Kaynak: TÜİK, Tüketici Fiyat Endeksi | (-) Veri yok | Not: Temel yıl 2025=100"

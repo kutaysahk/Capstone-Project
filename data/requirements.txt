@@ -1,0 +1,4 @@
+# Tested with Python 3.12 (Zehra, 2026-12-03). Update when the sandbox versions are known.
+pandas==3.0.3
+pyarrow==24.0.0
+openpyxl==3.1.5

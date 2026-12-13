@@ -1,0 +1,12 @@
+CONTEXT CARD — tuik_cpi_with_footnotes_tr.xlsx (xlsx, 15.1 KB)
+sheet 'TÜFE': 268 rows × 6 cols; header rows [1]; data rows 2–264 (263); unit: not stated
+  columns: A='Dönem':period_ym, B='Endeks':num_float, C='Aylık Değişim (%)':num_float, D='Yılbaşına Göre Değişim (%)':num_float, E='Yıllık Değişim (%)':num_float, F='12 Aylık Ortalama Değişim (%)':num_float
+FINDINGS:
+- HEADER_TURKISH: Column names contain Turkish letters: ['Dönem', 'Aylık Değişim (%)', 'Yılbaşına Göre Değişim (%)', 'Yıllık Değişim (%)', '12 Aylık Ortalama Değişim (%)'].
+- SIMILAR_COLUMNS: 4 different change-rate columns: Aylık Değişim (%); Yılbaşına Göre Değişim (%); Yıllık Değişim (%); 12 Aylık Ortalama Değişim (%).
+- PERIOD_TEXT [columns A]: Periods are text in 'YYYY-MM' form.
+- MISSING_TOKEN [columns B]: 3 cells hold ['-'] instead of a number (missing values).
+- PRECISION_VARIES [columns B]: Decimal places vary within the column (count by number of decimals: {2: 11, 3: 1, 5: 19, 6: 229}).
+- MIXED_NUMERIC_TYPES [columns C–F]: Column mixes 3 integer and 260 decimal values.
+- DESC_ORDER: Rows run newest first (2026-11 … 2005-01).
+- FOOTNOTE_ROWS: 3 footnote rows below the table (rows 266–268, e.g. 'Kaynak: TÜİK, Tüketici Fiyat Endeksi').

@@ -1,0 +1,16 @@
+CONTEXT CARD — Yıllara Göre İl Nüfusları (TR,DF_ADNKS_T30,1.1).xlsx (xlsx, 20.3 KB)
+sheet 'TR A NG_ADNKS NUFUS': 90 rows × 20 cols; metadata rows 1–5; header rows [7, 8]; data rows 9–90 (82); unit: not stated
+  columns: A='Zaman / İkamet edilen yer':text, B='2007':num_int, C='2008':num_int, D='2009':num_int, E='2010':num_int, F='2011':num_int, G='2012':num_int, H='2013':num_int, I='2014':num_int, J='2015':num_int, K='2016':num_int, L='2017':num_int, M='2018':num_int, N='2019':num_int, O='2020':num_int, P='2021':num_int, Q='2022':num_int, R='2023':num_int, S='2024':num_int, T='2025':num_int
+sheet 'TR A NG_ADNKS NUFUS_TAHMINI': 90 rows × 8 cols; metadata rows 1–5; header rows [7, 8]; data rows 9–90 (82); unit: not stated
+  columns: A='Zaman / İkamet edilen yer':text, B='2000':num_int, C='2001':num_int, D='2002':num_int, E='2003':num_int, F='2004':num_int, G='2005':num_int, H='2006':num_int
+FINDINGS:
+- MULTI_SHEET: The workbook has 2 sheets: ['TR A NG_ADNKS NUFUS', 'TR A NG_ADNKS NUFUS_TAHMINI'].
+- METADATA_ROWS [(2/2 sheets)]: Rows 1–5 hold titles/metadata above the table.
+- MULTIROW_HEADER [(2/2 sheets)]: Header spans 2 rows (7, 8) with 1 merged cells.
+- HEADER_SPACES [(2/2 sheets)]: Column names with leading/trailing spaces: ['İkamet edilen yer  '].
+- HEADER_TURKISH [(2/2 sheets)]: Column names contain Turkish letters: ['İkamet edilen yer'].
+- WIDE_YEARS [(2/2 sheets)]: 19 columns are years (2007…2025); the years are column names, not values.
+- TRAILING_SPACES [columns A (2/2 sheets)]: 82 values have leading/trailing spaces (e.g. 'Toplam  ').
+- TURKISH_I [columns A (2/2 sheets)]: Values contain the Turkish letters 'İ'/'ı'.
+- TOTAL_ROW [(2/2 sheets)]: Row(s) [9] are total rows ('Toplam') among the item rows.
+- ESTIMATES [(1/2 sheets)]: Sheet 'TR A NG_ADNKS NUFUS_TAHMINI' holds estimates (tahmin), not measured values.

@@ -1,0 +1,70 @@
+{
+  "file": "tuik_gdp_per_capita_2024_tr.csv",
+  "card_mode": "hints",
+  "profiler_version": "1.0",
+  "format": "csv",
+  "encoding": "cp1254",
+  "separator": ";",
+  "thousands": ".",
+  "decimal": ",",
+  "header_rows": 1,
+  "n_rows": 81,
+  "columns": {
+    "A": {
+      "name": "İBBS-3 Kodu",
+      "dtype": "text",
+      "samples": [
+        "TR100",
+        "TR211",
+        "TR212"
+      ],
+      "null_count": 0
+    },
+    "B": {
+      "name": "İl Adı",
+      "dtype": "text",
+      "samples": [
+        "İstanbul",
+        "Tekirdağ",
+        "Edirne"
+      ],
+      "null_count": 0
+    },
+    "C": {
+      "name": "Kişi Başı GSYH (TL)",
+      "dtype": "text: Turkish-format numbers",
+      "samples": [
+        "802.669,24",
+        "604.225,83",
+        "417.266,19"
+      ],
+      "null_count": 0
+    },
+    "D": {
+      "name": "Kişi Başı GSYH ($)",
+      "dtype": "text: Turkish-format numbers",
+      "samples": [
+        "24.451,61",
+        "18.406,45",
+        "12.711,13"
+      ],
+      "null_count": 0
+    }
+  },
+  "locale_flags": [
+    "cp1254_encoding",
+    "decimal_comma_thousands_dot",
+    "non_comma_separator",
+    "turkish_characters",
+    "turkish_column_names"
+  ],
+  "observations": {
+    "ENCODING_CP1254": "Encoding is cp1254 (Turkish Windows): not valid UTF-8; cp1254 gives 51 Turkish letters (e.g. 'İ', 'ş', 'ğ'). HINT: Use encoding='cp1254'; UTF-8 fails and latin-1 garbles 'İ'/'ş'.",
+    "SEPARATOR": "Fields are separated by ';'. HINT: Use sep=';'.",
+    "HEADER_TURKISH": "Column names contain Turkish letters: ['İBBS-3 Kodu', 'İl Adı', 'Kişi Başı GSYH (TL)', 'Kişi Başı GSYH ($)']. HINT: Type them exactly or rename the columns.",
+    "MULTI_UNIT": "Values are given in more than one unit side by side (TRY and USD). HINT: Pick the column for the unit the question asks for.",
+    "TURKISH_I (columns B)": "Values contain the Turkish letters 'İ'/'ı'. HINT: str.lower()/upper() are not Turkish-aware ('İzmir'.upper() -> 'İZMIR'); compare with a normalised key.",
+    "NUM_TR_FORMAT (columns C–D)": "Numbers are written in Turkish format (e.g. '802.669,24'): '.' separates thousands, ',' marks decimals. HINT: Use thousands='.', decimal=','."
+  },
+  "read_hint": "pd.read_csv(path, encoding='cp1254', sep=';', thousands='.', decimal=',')"
+}

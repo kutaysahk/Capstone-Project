@@ -1,0 +1,77 @@
+{
+  "file": "tuik_vehicle_registrations_tr.xlsx",
+  "card_mode": "hints",
+  "profiler_version": "1.0",
+  "format": "xlsx",
+  "thousands": ".",
+  "sheets": {
+    "Taşıt Kayıt": {
+      "rows": 2097,
+      "metadata_rows": [],
+      "header_rows": [
+        1
+      ],
+      "data_rows": "2–2097 (2096 rows)"
+    }
+  },
+  "columns": {
+    "(first sheet)": {
+      "A": {
+        "name": "Tarih",
+        "dtype": "text: day-first dates (DD.MM.YYYY / DD-MM-YYYY)",
+        "samples": [
+          "01.01.2005",
+          "01.02.2005",
+          "01.03.2005"
+        ],
+        "null_count": 0
+      },
+      "B": {
+        "name": "Araç Türü ",
+        "dtype": "text",
+        "samples": [
+          "Otobüs",
+          "Otomobil",
+          "Minibüs"
+        ],
+        "null_count": 0
+      },
+      "C": {
+        "name": "Kayıt Yapılan",
+        "dtype": "text: digits with '.' groups",
+        "samples": [
+          "928",
+          "26.949",
+          "1.795"
+        ],
+        "null_count": 0
+      },
+      "D": {
+        "name": "Kaydı Silinen",
+        "dtype": "text: whole numbers",
+        "samples": [
+          "284",
+          "5.742",
+          "458"
+        ],
+        "null_count": 0
+      }
+    }
+  },
+  "locale_flags": [
+    "day_first_dates",
+    "numbers_stored_as_text",
+    "thousands_dot_ambiguous",
+    "turkish_characters",
+    "turkish_column_names"
+  ],
+  "observations": {
+    "HEADER_SPACES": "Column names with leading/trailing spaces: ['Araç Türü ']. HINT: Strip df.columns.",
+    "HEADER_TURKISH": "Column names contain Turkish letters: ['Araç Türü', 'Kayıt Yapılan', 'Kaydı Silinen']. HINT: Type them exactly or rename the columns.",
+    "DATE_DMY (columns A)": "Dates are text in day-first DD.MM.YYYY form (e.g. '01.01.2005'; no value has a day above 12, so day-first is the Turkish convention, not proven by the file). HINT: pd.to_datetime without format reads them month-first or fails; use format='%d.%m.%Y'.",
+    "TURKISH_I (columns B)": "Values contain the Turkish letters 'İ'/'ı'. HINT: str.lower()/upper() are not Turkish-aware ('İzmir'.upper() -> 'İZMIR'); compare with a normalised key.",
+    "NUM_AS_TEXT (columns C–D)": "2096 numeric-looking values are stored as text cells in Excel. HINT: pd.read_excel converts some of them silently (e.g. '62.097' -> 62.097); read with dtype=str and convert yourself.",
+    "NUM_AMBIGUOUS_DOT (columns C–D)": "1558 values like '26.949' have a single '.' followed by 3 digits; in this column '.' separates thousands ('26.949' = 26949), because the separator is always followed by exactly 3 digits and the column also holds plain whole numbers below 1000. HINT: Default parsing reads '26.949' as the decimal 26.949; remove '.' before converting."
+  },
+  "read_hint": "pd.read_excel(path, sheet_name='Taşıt Kayıt', dtype=str)"
+}
