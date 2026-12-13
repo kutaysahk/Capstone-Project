@@ -1,0 +1,15 @@
+# Host-specific settings (§7.5.3): only .env.example is committed
+.env
+# Telemetry and artifacts (archived to the thesis release, never committed)
+runs/
+*.sqlite
+# uv-managed virtual environment
+.venv/
+# Python and tool caches
+__pycache__/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.hypothesis/
+# Generated report build output
+reports/_build/
