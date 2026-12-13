@@ -1,0 +1,37 @@
+# Default: normalize text to LF in the repo and in every working tree (overrides any core.autocrlf)
+*               text=auto eol=lf
+
+# Source, config, scripts, docs: always LF
+*.py            text eol=lf
+*.pyi           text eol=lf
+*.sh            text eol=lf
+*.j2            text eol=lf
+*.md            text eol=lf
+*.yaml          text eol=lf
+*.yml           text eol=lf
+*.toml          text eol=lf
+*.json          text eol=lf
+*.sql           text eol=lf
+*.txt           text eol=lf
+*.cfg           text eol=lf
+*.lock          text eol=lf
+*.sha256        text eol=lf
+.env.example    text eol=lf
+.gitattributes  text eol=lf
+.gitignore      text eol=lf
+Dockerfile      text eol=lf
+Makefile        text eol=lf
+matplotlibrc    text eol=lf
+Modelfile.*     text eol=lf
+
+# Raw data and binary artifacts: byte-exact, never normalized, never diffed or merged
+*.csv           binary
+*.tsv           binary
+*.xlsx          binary
+*.xls           binary
+*.png           binary
+*.jpg           binary
+*.pdf           binary
+*.ttf           binary
+*.sqlite        binary
+*.zst           binary
