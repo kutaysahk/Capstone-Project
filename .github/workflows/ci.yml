@@ -1,0 +1,43 @@
+# CI (ARCHITECTURE §2): third Linux environment that catches drift. M0 scope: environment gate,
+# lint, typing and unit tests. Sandbox image build + isolation tests are added in M2.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      # Full checkout; .gitattributes keeps every byte as committed.
+      - uses: actions/checkout@v7.0.1
+      # uv at the exact version pinned by [tool.uv] required-version in pyproject.toml.
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          version: "0.13.15"
+      # Exact locked environment; downloads the CPython patch from .python-version.
+      - name: Sync locked environment
+        run: uv sync --all-groups --locked
+      # CI .env is written from the committed template (dev role; never reportable).
+      - name: Create CI .env
+        run: cp .env.example .env
+      # Phase 0 gate; the log must contain "ENV OK (no-llm)" (ROADMAP M0 DoD 1).
+      - name: Environment gate
+        run: bash scripts/check_env.sh --no-llm
+      # Lint.
+      - name: ruff check
+        run: uv run ruff check .
+      # Formatting.
+      - name: ruff format
+        run: uv run ruff format --check .
+      # Strict typing.
+      - name: mypy
+        run: uv run mypy src
+      # Shell lint (preinstalled on ubuntu-24.04 runners, P8).
+      - name: shellcheck
+        run: shellcheck scripts/*.sh
+      # Unit tests.
+      - name: pytest unit
+        run: uv run pytest tests/unit -q

@@ -1,0 +1,78 @@
+# Host project definition for tr-data-agent (ARCHITECTURE §2, §7.1).
+[project]
+name = "tr-data-agent"
+version = "0.1.0"
+description = "Research instrument: self-correction of a local LLM data-analysis agent on Turkish tabular data"
+readme = "docs/ARCHITECTURE.md"
+# Exact patch lives in .python-version and must equal the sandbox image patch (§2).
+requires-python = "==3.12.*"
+# Host runtime dependencies (layers 1-5); ranges are the §2 constraints, exact pins live in uv.lock.
+dependencies = [
+    "openai>=2.30,<3",
+    "docker==7.2.0",
+    "pydantic>=2.11,<3",
+    "pydantic-settings>=2.6,<3",
+    "PyYAML>=6.0.2,<7",
+    "Jinja2>=3.1.6,<4",
+    "Pillow>=11.0,<13",
+    "nvidia-ml-py>=12.560,<14",
+    "typer>=0.15,<1",
+    "streamlit>=1.50,<2",
+]
+
+[dependency-groups]
+# In-sandbox data libraries (§5.2); exported hash-pinned to sandbox/requirements-sandbox.txt.
+harness = [
+    "pandas==2.3.3",
+    "numpy==2.3.*",
+    "matplotlib==3.10.*",
+    "openpyxl==3.1.5",
+    "defusedxml==0.7.1",
+]
+# Tooling: tests, typing, lint, hooks (§2).
+dev = [
+    "pytest>=8.3,<9",
+    "pytest-timeout>=2.3",
+    "hypothesis>=6.120",
+    "mypy>=1.15,<2",
+    "ruff>=0.12,<1",
+    "pre-commit>=4.0",
+]
+
+[build-system]
+# uv's own build backend installs the src/ packages into the venv.
+requires = ["uv_build>=0.13.15,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+# Only the host package exists at M0; tdharness is added in M2.
+module-name = "tdagent"
+
+[tool.uv]
+# Every teammate and CI must run the same uv (§2: required-version pinned at M0).
+required-version = "==0.13.15"
+# `uv run` uses the same groups as `uv sync --all-groups` (DEV_SETUP §6).
+default-groups = "all"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+# PTH = pathlib only (P1); PLW1514 = explicit text encoding (P2).
+select = ["E", "W", "F", "I", "B", "UP", "PTH", "PLW1514"]
+# PLW1514 is a preview rule; enable preview only for explicitly selected rules.
+preview = true
+explicit-preview-rules = true
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["src"]
+plugins = ["pydantic.mypy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+timeout = 120

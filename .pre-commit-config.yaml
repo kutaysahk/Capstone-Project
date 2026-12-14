@@ -1,0 +1,47 @@
+# Local commit gate (ARCHITECTURE §2 "Hooks", §7.1). Python tools run through uv so their
+# versions come from uv.lock instead of a second pin here.
+repos:
+  # Generic file hygiene hooks.
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      # Block files larger than 5 MB.
+      - id: check-added-large-files
+        args: ["--maxkb=5120"]
+      # Report (never rewrite) mixed line endings; datasets are binary and excluded by .gitattributes.
+      - id: mixed-line-ending
+        args: ["--fix=no"]
+        exclude: '\.(csv|tsv|xlsx|xls)$'
+  # Project tools pinned by uv.lock.
+  - repo: local
+    hooks:
+      # Lint (includes PTH and PLW1514 portability rules).
+      - id: ruff
+        name: ruff
+        entry: uv run ruff check
+        language: system
+        types: [python]
+      # Formatting check only; never rewrites on commit.
+      - id: ruff-format
+        name: ruff-format
+        entry: uv run ruff format --check
+        language: system
+        types: [python]
+      # Strict typing over the whole src tree.
+      - id: mypy
+        name: mypy
+        entry: uv run mypy src
+        language: system
+        pass_filenames: false
+        types: [python]
+      # Same rule as check_env.sh check 7: verify the manifest; empty only while no datasets exist.
+      - id: verify-checksums
+        name: verify-checksums
+        language: system
+        pass_filenames: false
+        always_run: true
+        entry: >-
+          bash -c 'if [[ -s benchmark/checksums.sha256 ]]; then
+          sha256sum --check --strict --quiet benchmark/checksums.sha256;
+          else ! find benchmark/datasets tests/fixtures/datasets -type f
+          \( -name "*.csv" -o -name "*.xlsx" \) 2>/dev/null | grep -q .; fi'
