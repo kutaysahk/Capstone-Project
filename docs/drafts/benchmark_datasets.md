@@ -62,10 +62,10 @@ All 8 files are stored exactly as downloaded. The sha256 values below are the on
 | --- | --- | --- | --- | --- | --- |
 | ds01 | istanbul-dams-daily-occupancy-rates.xlsx | 871,515 | 8,520 × 12 | XLSX, single sheet (“Sayfa2”) | `49969fecf9e253b07c54a476334515d425fe3fc944a9750b18a7283d4e0f44d3` |
 | ds03 | 2024\_gunluk\_arac\_sayim.csv | 4,549,963 | 73,571 × 6 | utf-8-sig · `;` | `4aa157a1fc3954ee7fef278e74f79d2d6ca67f09b7cb98b9e337d653b1466454` |
-| ds04 | Ay\_ve\_Yıllara\_Göre\_Kaydı\_Yapılan\_ve\_Kaydı\_Silinen\_Motorlu\_Kara\_Taşıtları\_Sayısı\_TR\_DF\_MOTORLU\_KARA\_TASIT\_KAYDI\_V1\_1.0.csv | 1,353,541 | 9,072 × 14 | utf-8-sig · `;` | `00354c387532650c0877bebff72a63067ee454be8d512d1099c9b8ef19fc22b1` |
+| ds04 | Ay ve Yıllara Göre Kaydı Yapılan ve Kaydı Silinen Motorlu Kara Taşıtları Sayısı (TR,DF\_MOTORLU\_KARA\_TASIT\_KAYDI\_V1,1.0).csv | 1,353,541 | 9,072 × 14 | utf-8-sig · `;` | `00354c387532650c0877bebff72a63067ee454be8d512d1099c9b8ef19fc22b1` |
 | ds05 | izbb-sebzemeyve-hal-fiyatlari.csv | 1,637,530 | 34,001 × 7 | utf-8 · `;` | `28040bedd31df0c89d3eab9571038a116631a6c7c5a202ce55fd40ef4d8fbf33` |
 | ds06 | hava-kalitesi-olcum-degerleri\_2006-2015.csv | 2,288,622 | 74,285 × 6 | ASCII (utf-8 compatible) · `;` | `699c0bb5229a758765bc9932748c741171b23f9b79f42e196036111d302a1b25` |
-| ds07 | Yıllara\_Göre\_İl\_Nüfusları\_TR\_DF\_ADNKS\_T30\_1.1.csv | 177,559 | 1,578 × 12 | utf-8 · `;` | `079f902d89348dfa69f42e1a2d8d971127e47e981b9d232948df0eda35b1d8cd` |
+| ds07 | Yıllara Göre İl Nüfusları (TR,DF\_ADNKS\_T30,1.1).csv | 177,559 | 1,578 × 12 | utf-8 · `;` | `079f902d89348dfa69f42e1a2d8d971127e47e981b9d232948df0eda35b1d8cd` |
 | ds08 | iski-ilce-ve-mahalle-bazl-gelen-ve-cevaplanan-kanal-arza-says-2023.xlsx | 38,612 | 973 × 5 | XLSX, single sheet (“Export Worksheet”) | `bc1e8d466ad0a34f5d07eb2d5ca5fb1ae4df80d6f64ded300e98aee77a31375e` |
 | Spare | iski-ilce-ve-mahalle-bazl-gelen-ve-cevaplanan-kanal-arza-says-2022.xlsx | 43,764 | 974 × 5 | XLSX, single sheet (“Export Worksheet”) | `c6756a6e72c79b60e6148997c5510f70fe97ec496bc981b18c1f8ab9ed7c0900` |
 
