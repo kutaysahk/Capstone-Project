@@ -109,7 +109,7 @@ Each card holds what SOURCE.md and dataset.yaml need. Licenses marked “to be v
 
 | Field | Value |
 | --- | --- |
-| Source | TÜİK Veri Portalı, dataflow TR,DF\_OLUM\_IL\_NEDEN\_C,1.0: [data page](https://veriportali.tuik.gov.tr/tr/databrowser/tuik/TR,DF_OLUM_IL_NEDEN_C,1.0) (URL to be confirmed). CSV export settings: Etiket formatı “Ad”, Sütun ayırıcı `;`, Metin niteleyici `"` |
+| Source | TÜİK Veri Portalı, dataflow TR,DF\_OLUM\_IL\_NEDEN\_C,1.0: [data page](https://veriportali.tuik.gov.tr/tr/databrowser/tuik/TR,DF_OLUM_IL_NEDEN_C,1.0). CSV export settings: Etiket formatı “Ad”, Sütun ayırıcı `;`, Metin niteleyici `"` |
 | License | TÜİK terms of use (to be verified) |
 | Category | REAL, test |
 | Structure | Long format, yearly, 2018–2025. 81 provinces × 10 causes of death (including “Toplam”). 4 columns are completely empty. Aggregated counts, no personal data. |
