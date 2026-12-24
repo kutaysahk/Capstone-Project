@@ -1,29 +1,30 @@
 # Benchmark datasets: inventory and data cards
 
-Prepared by Zehra Kolat · 24 December 2026
+Dec 24, 2026 · @capstone
 
 ## Summary
 
-All 7 REAL slots of the benchmark have a candidate: 5 CSV and 2 XLSX, plus 1 spare XLSX. The one open risk is that the two XLSX candidates (ds01 and ds08) may not reach the minimum of 2 formal traps required by trap-report.
+All 7 REAL slots of the benchmark have a candidate: 5 CSV and 2 XLSX, plus 2 spare XLSX. The one open risk is ds01: the dams XLSX may not reach the minimum of 2 formal traps required by trap-report.
 
-- **CSV slots (ds03–ds07):** 5 candidates. 4 clearly meet the formal trap requirement; Yıllara Göre İl Nüfusları sits exactly at the minimum (2 traps).
-- **XLSX slots (ds01, ds08):** both contain many silent errors, but probably only 1 formal trap each. The final count will come from `tdagent benchmark trap-report` in M6.
+- **CSV slots (ds03–ds07):** 5 candidates, all with at least 2 formal traps. Yıllara Göre İl Nüfusları and the new ölüm nedenleri table sit exactly at the minimum (2 traps).
+- **XLSX slots (ds01, ds08):** ds08 is now a TÜİK XLSX exported with every dimension on rows: preamble rows, one header row and no merged cells, so 2–3 formal traps. ds01 (dams) has many silent errors but probably only 0–1 formal traps. The final counts will come from `tdagent benchmark trap-report` in M6.
 - **No file has been added to the repo yet.** The files are stored outside the repo until the M6 dataset-change PR.
 - Every file is kept exactly as downloaded. None was opened in Excel or re-saved.
-- All files were downloaded on 24.12.2026. Their sha256 values were computed twice that day and matched.
+- All files were downloaded on 24.12.2026. Their sha256 values were computed with `sha256sum` and match `SHA256SUMS.txt` in the shared folder.
 
 | Slot | Dataset | Source | Format | Formal traps |
 | --- | --- | --- | --- | --- |
 | ds01 (dev) | İstanbul Barajları Günlük Doluluk Oranları | İSKİ / İBB | XLSX | Borderline (0–1) |
 | ds03 (test) | Günlük Araç Sayımı 2024 | İBB | CSV | 3 |
-| ds04 (test) | Ay ve Yıllara Göre Kaydı Yapılan ve Kaydı Silinen Motorlu Kara Taşıtları Sayısı | TÜİK | CSV | 2 |
+| ds04 (test) | İl ve Seçilmiş Ölüm Nedenlerine Göre Ölümler | TÜİK | CSV | 2 |
 | ds05 (test) | 2024 Yılı Günlük Sebze ve Meyve Hal Fiyatları | İzmir BB | CSV | 2 |
 | ds06 (test) | 2006 - 2015 Hava Kalitesi Ölçüm Değerleri | İzmir BB | CSV | 2 |
 | ds07 (test) | Yıllara Göre İl Nüfusları | TÜİK | CSV | 2 |
-| ds08 (test) | İSKİ 2023 Yılı İlçe ve Mahalle Bazlı Gelen ve Cevaplanan Kanal Arıza Sayısı | İSKİ / İBB | XLSX | Borderline (1) |
-| Spare | İSKİ 2022 Yılı İlçe ve Mahalle Bazlı Gelen ve Cevaplanan Kanal Arıza Sayısı | İSKİ / İBB | XLSX | Borderline (1) |
+| ds08 (test) | Ay ve Yıllara Göre Kaydı Yapılan ve Kaydı Silinen Motorlu Kara Taşıtları Sayısı | TÜİK | XLSX | 2–3 |
+| Spare 1 | İSKİ 2023 Yılı İlçe ve Mahalle Bazlı Gelen ve Cevaplanan Kanal Arıza Sayısı | İSKİ / İBB | XLSX | Borderline (1) |
+| Spare 2 | İSKİ 2022 Yılı İlçe ve Mahalle Bazlı Gelen ve Cevaplanan Kanal Arıza Sayısı | İSKİ / İBB | XLSX | Borderline (1) |
 
-Dataset names are kept in their original Turkish, as published by the source. Slot numbers are a proposal; the final assignment belongs to R1 in M6.
+Dataset names are kept in their original Turkish, as published by the source. Each table appears in one slot only, in one format, so no data is shared between dev and test. Slot numbers are a proposal; the final assignment belongs to R1 in M6.
 
 ## Selection criteria
 
@@ -56,20 +57,21 @@ The “silent errors” listed in this document are outside the formal list. The
 
 ## Inventory
 
-All 8 files are stored exactly as downloaded. The sha256 values below are the ones that should appear in the manifest after `make checksums`.
+All 9 files are stored exactly as downloaded. The sha256 values below match `SHA256SUMS.txt` in the shared folder and are the ones that should appear in the manifest after `make checksums`.
 
 | Slot | Original file name | Size (bytes) | Rows × columns | Encoding · delimiter | sha256 |
 | --- | --- | --- | --- | --- | --- |
 | ds01 | istanbul-dams-daily-occupancy-rates.xlsx | 871,515 | 8,520 × 12 | XLSX, single sheet (“Sayfa2”) | `49969fecf9e253b07c54a476334515d425fe3fc944a9750b18a7283d4e0f44d3` |
 | ds03 | 2024\_gunluk\_arac\_sayim.csv | 4,549,963 | 73,571 × 6 | utf-8-sig · `;` | `4aa157a1fc3954ee7fef278e74f79d2d6ca67f09b7cb98b9e337d653b1466454` |
-| ds04 | Ay ve Yıllara Göre Kaydı Yapılan ve Kaydı Silinen Motorlu Kara Taşıtları Sayısı (TR,DF\_MOTORLU\_KARA\_TASIT\_KAYDI\_V1,1.0).csv | 1,353,541 | 9,072 × 14 | utf-8-sig · `;` | `00354c387532650c0877bebff72a63067ee454be8d512d1099c9b8ef19fc22b1` |
+| ds04 | İl ve Seçilmiş Ölüm Nedenlerine Göre Ölümler (TR,DF\_OLUM\_IL\_NEDEN\_C,1.0).csv | 863,352 | 6,180 × 12 | utf-8-sig · `;` | `a0afbc4bc8ea911ab18d1f59f45d0fd7aa81a5d8a8d932ce0fcb464bcdb985b0` |
 | ds05 | izbb-sebzemeyve-hal-fiyatlari.csv | 1,637,530 | 34,001 × 7 | utf-8 · `;` | `28040bedd31df0c89d3eab9571038a116631a6c7c5a202ce55fd40ef4d8fbf33` |
 | ds06 | hava-kalitesi-olcum-degerleri\_2006-2015.csv | 2,288,622 | 74,285 × 6 | ASCII (utf-8 compatible) · `;` | `699c0bb5229a758765bc9932748c741171b23f9b79f42e196036111d302a1b25` |
 | ds07 | Yıllara Göre İl Nüfusları (TR,DF\_ADNKS\_T30,1.1).csv | 177,559 | 1,578 × 12 | utf-8 · `;` | `079f902d89348dfa69f42e1a2d8d971127e47e981b9d232948df0eda35b1d8cd` |
-| ds08 | iski-ilce-ve-mahalle-bazl-gelen-ve-cevaplanan-kanal-arza-says-2023.xlsx | 38,612 | 973 × 5 | XLSX, single sheet (“Export Worksheet”) | `bc1e8d466ad0a34f5d07eb2d5ca5fb1ae4df80d6f64ded300e98aee77a31375e` |
-| Spare | iski-ilce-ve-mahalle-bazl-gelen-ve-cevaplanan-kanal-arza-says-2022.xlsx | 43,764 | 974 × 5 | XLSX, single sheet (“Export Worksheet”) | `c6756a6e72c79b60e6148997c5510f70fe97ec496bc981b18c1f8ab9ed7c0900` |
+| ds08 | Ay ve Yıllara Göre Kaydı Yapılan ve Kaydı Silinen Motorlu Kara Taşıtları Sayısı (TR,DF\_MOTORLU\_KARA\_TASIT\_KAYDI\_V1,1.0).xlsx | 201,912 | 9,072 × 5 | XLSX, single sheet (“TR M PN”) | `4d0524eba82d18569210bc5dbe605efa76f4d7f615825bcb6bf09b281f3bae43` |
+| Spare 1 | iski-ilce-ve-mahalle-bazl-gelen-ve-cevaplanan-kanal-arza-says-2023.xlsx | 38,612 | 973 × 5 | XLSX, single sheet (“Export Worksheet”) | `bc1e8d466ad0a34f5d07eb2d5ca5fb1ae4df80d6f64ded300e98aee77a31375e` |
+| Spare 2 | iski-ilce-ve-mahalle-bazl-gelen-ve-cevaplanan-kanal-arza-says-2022.xlsx | 43,764 | 974 × 5 | XLSX, single sheet (“Export Worksheet”) | `c6756a6e72c79b60e6148997c5510f70fe97ec496bc981b18c1f8ab9ed7c0900` |
 
-Row counts exclude the header row. All CSVs use CRLF line endings. Every file is inside the envelope: the largest is 4.5 MB, the longest 74,285 rows, the widest 14 columns.
+Row counts exclude header and preamble rows. All CSVs use CRLF line endings. Every file is inside the envelope: the largest is 4.5 MB, the longest 74,285 rows, the widest 14 columns.
 
 ## Data cards
 
@@ -103,19 +105,19 @@ Each card holds what SOURCE.md and dataset.yaml need. Licenses marked “to be v
 | Query ideas | Sensors named “İstanbul Havalimanı”; monthly mean vehicle count; weekday vs weekend difference; bar chart of the 10 busiest sensors |
 | Limitations | No empty cells. With 251 categories, charts need a top-N filter. |
 
-### ds04: Ay ve Yıllara Göre Kaydı Yapılan ve Kaydı Silinen Motorlu Kara Taşıtları Sayısı
+### ds04: İl ve Seçilmiş Ölüm Nedenlerine Göre Ölümler
 
 | Field | Value |
 | --- | --- |
-| Source | TÜİK Veri Portalı: [data page](https://veriportali.tuik.gov.tr/tr/databrowser/tuik/categories/15/15_2/15_2_1/TR,DF_MOTORLU_KARA_TASIT_KAYDI_V1,1.0). CSV export settings: Etiket formatı “Ad”, Sütun ayırıcı `;`, Metin niteleyici `"` |
+| Source | TÜİK Veri Portalı, dataflow TR,DF\_OLUM\_IL\_NEDEN\_C,1.0: [data page](https://veriportali.tuik.gov.tr/tr/databrowser/tuik/TR,DF_OLUM_IL_NEDEN_C,1.0) (URL to be confirmed). CSV export settings: Etiket formatı “Ad”, Sütun ayırıcı `;`, Metin niteleyici `"` |
 | License | TÜİK terms of use (to be verified) |
 | Category | REAL, test |
-| Structure | Long format, monthly, 2005-01 – 2026-11. 9 vehicle types (including “Toplam”) × 2 indicators × monthly and cumulative periods. 6 columns are completely empty. |
-| Columns | Coğrafi Kapsam, Gözlem Sıklığı, İstatistiksel Gösterge, Ay, Araç Türü, Ölçü Birimi, Zaman, Gözlem Değeri, plus 6 empty metadata columns |
-| Formal traps | 2: `;` delimiter, Turkish letters in categorical values (“Özel Amaçlı”, “Kaydı Silinen”). The Ay column may count as DATE\_TR\_MONTH; not certain. |
-| Silent errors | The Ay column mixes monthly values (“Kasım”) with cumulative ones (“Ocak-Kasım”). “Toplam” is listed as a vehicle type and equals the sum of the other 8. Registered and deregistered counts share one column. |
-| Query ideas | Rows for Otomobil; total registrations in 2025 by vehicle type; deregistered/registered ratio; line chart of Otomobil registrations by year |
-| Limitations | No missing values; all values are integers. |
+| Structure | Long format, yearly, 2018–2025. 81 provinces × 10 causes of death (including “Toplam”). 4 columns are completely empty. Aggregated counts, no personal data. |
+| Columns | İstatistiksel Gösterge, Gözlem Sıklığı, Coğrafi Kapsam, Ölüm Nedeni, Zaman, Gözlem Değeri, Gizlilik Durumu, Gözlem Durumu, plus 4 empty metadata columns |
+| Formal traps | 2: `;` delimiter, İ/ı in categorical values (İstanbul, Iğdır, “İyi Huylu ve Kötü Huylu Tümörler”, “İç Salgı Bezi”) |
+| Silent errors | “Toplam” is listed as a cause of death and equals the sum of the other 9 for every province and year, so summing all causes doubles the total. 2,371 of 6,180 rows are marked “Revize edilmiş değer” in Gözlem Durumu. COVID-19 rows are absent for 2018–2019 and only partly present for 2023–2025, so the missing years are absent rows, not zeros. Cause names are long and contain commas and parentheses. |
+| Query ideas | Deaths in İstanbul in 2024; share of each cause in 2023 (excluding Toplam); provinces with the highest COVID-19 deaths in 2021; bar chart of deaths by cause (10 categories) |
+| Limitations | No decimals; years only, no day-level dates. |
 
 ### ds05: 2024 Yılı Günlük Sebze ve Meyve Hal Fiyatları
 
@@ -159,41 +161,68 @@ Each card holds what SOURCE.md and dataset.yaml need. Licenses marked “to be v
 | Query ideas | Population trend of Iğdır; provinces with the largest drop between 2022 and 2023; percentage growth 2007–2025; bar chart of the 10 most populous provinces |
 | Limitations | The weakest CSV candidate: no missing values, no decimals, 83 categories. It can be replaced if a better İBB CSV is found. |
 
-### ds08: İSKİ 2023 Yılı İlçe ve Mahalle Bazlı Gelen ve Cevaplanan Kanal Arıza Sayısı
+### ds08: Ay ve Yıllara Göre Kaydı Yapılan ve Kaydı Silinen Motorlu Kara Taşıtları Sayısı (XLSX)
+
+| Field | Value |
+| --- | --- |
+| Source | TÜİK Veri Portalı: [data page](https://veriportali.tuik.gov.tr/tr/databrowser/tuik/categories/15/15_2/15_2_1/TR,DF_MOTORLU_KARA_TASIT_KAYDI_V1,1.0). Excel export with every dimension on rows (Zaman, Ay, Araç Türü, İstatistiksel Gösterge) and nothing on columns |
+| License | TÜİK terms of use (to be verified) |
+| Category | REAL, test |
+| Structure | Single sheet (“TR M PN”), no merged cells. 5 preamble rows (title, Coğrafi Kapsam, Gözlem Sıklığı, Ölçü Birimi, blank), then one header row and 9,072 data rows. Monthly, 2005-01 – 2026-11. |
+| Columns | Zaman, Ay, Araç Türü, İstatistiksel Gösterge, plus one value column with an empty header |
+| Formal traps | 2–3: preamble rows, İ/ı in categorical values (“Özel Amaçlı”, “Trafikten Kaydı Silinen”), and possibly DATE\_TR\_MONTH (Ay: Kasım, Ocak) |
+| Silent errors | The value column has no header. Text cells end with two spaces (“Toplam  “, “2026-11  “), so exact-match filters return nothing. Ay mixes monthly values (“Kasım”) with cumulative ones (“Ocak-Kasım”). “Toplam” is listed as a vehicle type and equals the sum of the other 8. Registered and deregistered counts share one column. |
+| Query ideas | Rows for Otomobil; total registrations in 2025 by vehicle type; deregistered/registered ratio; line chart of Otomobil registrations by year |
+| Limitations | No missing values; all values are integers. The CSV export of the same table is not used anywhere else, so the data appears only in this slot. |
+
+### Spare 1: İSKİ 2023 Yılı İlçe ve Mahalle Bazlı Gelen ve Cevaplanan Kanal Arıza Sayısı
 
 | Field | Value |
 | --- | --- |
 | Source | İSKİ, İBB Açık Veri Portalı: [resource page](https://data.ibb.gov.tr/dataset/iski-ilce-ve-mahalle-bazli-gelen-ve-cevaplanan-kanal-ariza-sayisi/resource/4efa8ceb-60a1-485a-a42e-4a1f0acf36ca) |
 | License | İBB Açık Veri Lisansı (İBB Open Data License) |
-| Category | REAL, test |
+| Category | Spare XLSX (can replace ds01 or ds08) |
 | Structure | Single sheet, no merged cells, one header row. 2023 (Mart). 40 district values, 817 neighbourhoods. The portal preview failed to load this file (“0 records”). |
 | Columns | YIL, ILCE, MAHALLE, GELEN\_ARIZA, GIDERILEN ARIZA |
 | Formal traps | Borderline, 1: uppercase İ in categorical values (ŞİŞLİ, İNÖNÜ MAH) |
 | Silent errors | One row has a district outside İstanbul (“DÜZCE”). YIL is stored as text (‘2023’). Abbreviated district names (B.ÇEKMECE, G.O.PAŞA, K.ÇEKMECE). 89 neighbourhood names occur in more than one district. “MAH” and “MAH.” are mixed (112 names end with a dot). Headers are inconsistent (underscore vs space). In 18 rows the resolved count is lower than the incoming count. |
-| Query ideas | Neighbourhoods of ŞİŞLİ; total faults per district; resolution rate (GIDERILEN / GELEN); bar chart of the 10 neighbourhoods with the most faults |
-| Limitations | No date column and no empty cells. The formal trap count may fall below the trap-report requirement. |
+| Limitations | No date column and no empty cells. |
 
-### Spare: İSKİ 2022 Yılı İlçe ve Mahalle Bazlı Gelen ve Cevaplanan Kanal Arıza Sayısı
+### Spare 2: İSKİ 2022 Yılı İlçe ve Mahalle Bazlı Gelen ve Cevaplanan Kanal Arıza Sayısı
 
 | Field | Value |
 | --- | --- |
 | Source | İSKİ, İBB Açık Veri Portalı: [resource page](https://data.ibb.gov.tr/dataset/iski-ilce-ve-mahalle-bazli-gelen-ve-cevaplanan-kanal-ariza-sayisi/resource/12c7d043-82ab-4794-9198-063784d1102f) |
 | License | İBB Açık Veri Lisansı (İBB Open Data License) |
-| Category | Spare (can replace ds08) |
+| Category | Spare XLSX |
 | Structure | Single sheet, no merged cells, one header row. 2022. 39 districts, 818 neighbourhoods. |
 | Columns | Yıl, İlçe, Mahalle, Gelen Arıza, Cevaplanan Arıza |
 | Formal traps | Borderline, 1: uppercase İ in categorical values |
 | Silent errors | Abbreviated district names; the same neighbourhood name in different districts (“CUMHURİYET MAH” in 11 districts); “MAH” and “MAH.” mixed; in 14 rows the answered count is lower than the incoming count. |
 | Limitations | Lacks the DÜZCE and text-year traps of the 2023 file. |
 
-The 2019 file of the same dataset was rejected: its data is on the third sheet and the first sheet is metadata. The Konya trafik-2025.csv file was also rejected: it has no categorical column and 0 formal traps.
+### Rejected candidates
+
+| Candidate | Reason |
+| --- | --- |
+| Motorlu kara taşıtları, CSV export | Same table as ds08; one format only, to avoid duplicate data |
+| Yıllara Göre İl Nüfusları, XLSX export | Same table as ds07; also has a second related sheet (NUFUS\_TAHMINI) |
+| İkamet edilen il ve doğum yerine göre nüfus (CSV) | Same ADNKS population source as ds07; 82 × 84 province combinations |
+| İSKİ kanal arızası 2019 (XLSX) | Data on the third sheet; the first sheet is metadata |
+| Konya trafik-2025.csv | No categorical column; 0 formal traps |
+| Şehir Hatları Sefer Sayıları 2025 (XLSX) | 121 rows × 3 columns; 1 formal trap |
+| Havalimanları aylık yolcu sayısı / yük miktarı (CSV) | Comma delimiter, ISO dates, plain integers; 1 formal trap |
+| İBB lokasyonlar 03.2025 (XLSX) | Free-text location names, no categorical, date or measure column |
+| 2008 İstanbul Batimetri | About 1,049,000 rows, above the 200,000-row limit |
+| Deniz Ulaşım İstasyonları | GeoJSON, not CSV or XLSX |
+| TÜİK XLSX exports with columns in the pivot | Merged multi-row headers (out of scope, ARCHITECTURE §1.3 #10) |
 
 ## Risks and next steps
 
-The main risk is the XLSX slots. If ds01 and ds08 fail the 2-trap requirement in trap-report, a replacement XLSX must be found before M6. ROADMAP is frozen, so changing the requirement is not an option.
+The main risk is ds01. If the dams XLSX fails the 2-trap requirement in trap-report, it can be replaced before M6 by another TÜİK table exported to Excel with every dimension on rows, as done for ds08 (the table must not be one already used in a test slot). ROADMAP is frozen, so changing the requirement is not an option.
 
 - [ ] Verify the licenses marked “to be verified” (TÜİK, İzmir hal fiyatları) on their own pages
-- [ ] Search for a spare XLSX: an İBB file with a single sheet, no merged headers, and a preamble row at the top or a TOPLAM row at the bottom
+- [ ] Optional: prepare a spare ds01 XLSX from a TÜİK table not used in any test slot, exported to Excel with every dimension on rows
 - [ ] Until M6 (W10), keep the files outside the repo, read-only, under their original names. Placing them under `benchmark/datasets` now makes check\_env.sh check 7 (DATASET\_CHECKSUMS) FAIL.
 - [ ] In M6, run `tdagent benchmark trap-report` on every file and compare the results with the estimates in this document
 - [ ] Write SOURCE.md and dataset.yaml for every REAL file (templates below)
